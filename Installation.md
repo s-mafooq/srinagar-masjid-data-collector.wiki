@@ -16,11 +16,14 @@ Clone repo and enter directory.
 
 ## Install dependencies:
 
+
+***
 bash
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 Verify ChromeDriver path in masjid_scraper.py and update if needed.
 
 ## Tips
 On Linux/macOS, ensure chromedriver is executable and in PATH.
 
 Use a virtual environment to isolate dependencies.
+***
