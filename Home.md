@@ -1,7 +1,7 @@
 # 🕌 Welcome to the Srinagar Masjid Data Collector Wiki!
 The Srinagar Masjid Data Collector is a Python + Selenium web scraper for Google Maps that gathers detailed information about masjids/mosques in Srinagar, India.
 
-## This wiki is here to:
+### This wiki is here to:
 
 📍 Lay out the roadmap of the project
 
@@ -11,23 +11,23 @@ The Srinagar Masjid Data Collector is a Python + Selenium web scraper for Google
 
 🤝 Help others collaborate and extend the project
 
-## 📂 Table of Contents
+## Table of Contents
 
-About the Project
+1. About the Project
 
-Features
+2. Features
 
-Installation & Setup
+3. Installation & Setup
 
-How to Use
+4. How to Use
 
-Roadmap
+5. Roadmap
 
-Current Status
+6. Current Status
 
-License & Usage
+7. License & Usage
 
-## 📜 About the Project
+## About the Project
 
 ### The goal of this tool is to:
 
@@ -39,7 +39,7 @@ License & Usage
 
 * Provide an optional CSV cleaner to standardize and filter output
 
-## ✨ Features
+## Features
 
 * Accurate Data Capture – Extracts essential mosque details
 
@@ -51,43 +51,49 @@ License & Usage
 
 * Robust Error Handling with rate limiting
 
-## 🔧 Installation & Setup
+## Installation & Setup
 
-See Installation Guide for:
+* See Installation Guide for:
 
-Prerequisites (Python, Selenium, ChromeDriver)
+* Prerequisites (Python, Selenium, ChromeDriver)
 
-Required Dependencies (requirements.txt)
+* Required Dependencies (requirements.txt)
 
-Configuration options
+* Configuration options
 
-## ▶️ How to Use
+## How to Use
 
-Run the scraper:
+### Run the scraper:
 
-bash
-python masjid_scraper.py
-Optional CSV Cleaning:
+_bash_
 
-bash
-python clean_masjid_data.py
+`python masjid_scraper.py`
+
+### Optional CSV Cleaning:
+
+_bash_
+
+`python clean_masjid_data.py`
+
 See the Usage Guide for details and examples.
 
-🗺 Roadmap
-✅ Initial data collection from Google Maps
+## Roadmap
 
-🔄 Expand amenities recognition
+Initial data collection from Google Maps
 
-📍 Integrate map visualizations
+Expand amenities recognition
 
-📊 Add analytics dashboard
+Integrate map visualizations
 
-📈 Current Status
+Add analytics dashboard
+
+### Current Status
+
 Version: 1.0 (Initial Release)
 Coverage: Srinagar city area
 Data Points Collected: Name, Address, Latitude, Longitude, Amenities, Profile Image (if available)
 
-⚖️ License & Usage
+## License & Usage
 Licensed under the MIT License — see LICENSE.
 Please respect Google Maps’ Terms of Service and use for educational purposes only.
 
