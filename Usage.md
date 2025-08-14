@@ -1,6 +1,6 @@
 ## Step-by-step running instructions and outputs.
 
-## Run Scraper
+### Run Scraper
 
 _bash_
 
