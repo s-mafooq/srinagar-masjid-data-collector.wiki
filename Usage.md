@@ -1,5 +1,3 @@
-# Usage
-
 ## Step-by-step running instructions and outputs.
 
 ## Run Scraper
